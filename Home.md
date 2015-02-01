@@ -81,7 +81,7 @@ Please note that you don't have to provide headers such as Host and Content-Leng
 
 For using POST, PUT and DELETE we need to supply the verb parameter:
 ```
-c:\> sb -u http://google.com -v POST
+c:\> sb -u http://google.com -m POST
 ```
 But this request would require a payload as well which we need to supply. We use the template file to supply HTTP payload as well as any headers. Similar to an HTTP request, there must be an empty line between headers and body:
 
